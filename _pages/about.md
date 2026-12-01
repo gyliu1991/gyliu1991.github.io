@@ -12,7 +12,7 @@ At present, I maintain long-term academic cooperation and joint research work wi
 
 What’s New
 ====
-[11/2026] Our project funded by the National Natural Science Foundation of China (NSAF Joint Program, No. U2630218, 01/2027–12/2030) got approved, where I will serve as the Task Co-PI!
+[11/2026] Our project funded by the National Natural Science Foundation of China (NSAF Joint Program, No. U2630218, 01/2027–12/2030) got approved, where I will serve as CO-Investigator!
 
 [10/2026] Our paper “Manipulating Multimodal Neurons: A Semantically Guided Adversarial Attack Against Open-Vocabulary Object Detection” got accepted in IEEE TDSC! Congrats to Liangbo! 
 
