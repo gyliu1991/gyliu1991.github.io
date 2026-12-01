@@ -55,7 +55,7 @@ Research Areas
 
 Research Grants
 ====
-* National Natural Science Foundation of China (NSAF Joint Program), No.U2630218, 1/2027-12/2030, Task Co-PI
+* National Natural Science Foundation of China (NSAF Joint Program), No.U2630218, 1/2027-12/2030, Task Co-Investigator
 * Ministry of Education Overseas Postdoctoral Talent Introduction Program (Return-to-China Track), PI
 * National Natural Science Foundation of China (Youth Program), No.62506138, 1/2026-12/2028, PI
 * Department of Science and Technology of Hubei Province (Regional Science and Technology Innovation Program - International S&T Cooperation), No. 2025EHA033, 8/2025-7/2027, PI
