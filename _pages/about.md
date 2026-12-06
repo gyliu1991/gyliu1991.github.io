@@ -1,3 +1,11 @@
+---
+permalink: /
+title: "About Me"
+author_profile: true
+redirect_from: 
+  - /about/
+  - /about.html
+---
 <style>
   /* 全局二级标题间距 */
   .page__content h2 {
