@@ -269,7 +269,7 @@ Selected Publications
 
 
 Research Grants
-====
+===
 <div class="info-item">
   <span class="badge badge-venue">Task Co-Investigator</span>
   <span class="badge badge-soft">2027 – 2029</span>
@@ -279,23 +279,22 @@ Research Grants
 
 <div class="info-item">
   <span class="badge badge-ccf">PI</span>
-  <span class="badge badge-soft">2026 - 2028</span>
+  <span class="badge badge-soft">2026 – 2028</span>
   <span class="info-title">National Natural Science Foundation of China (NSFC) – Youth Program</span>
   <div class="info-sub">Grant No. 62506138</div>
 </div>
 
 <div class="info-item">
-  <span class="badge badge-venue">PI</span>
+  <span class="badge badge-ccf">PI</span>
   <span class="badge badge-soft">2025 – 2027</span>
   <span class="info-title">Key R&amp;D Program of Hubei Province (International Science &amp; Technology Cooperation)</span>
   <div class="info-sub">Grant No. 2025EHA033</div>
 </div>
 
-
 Honors & Student Supervision
-====
+===
 <div class="info-item">
-  <span class="badge badge-top">2026</span>
+  <span class="badge badge-ccf">2026</span>
   <span class="info-title">World's Top 2% Scientists</span>
   <div class="info-sub">Stanford University / Elsevier</div>
 </div>
@@ -307,7 +306,7 @@ Honors & Student Supervision
 </div>
 
 <div class="info-item">
-  <span class="badge badge-top">2025 · Advisor</span>
+  <span class="badge badge-ccf">2025 · Advisor</span>
   <span class="info-title">National Grand Prize, AI Special Track, 19th "Challenge Cup" National Competition</span>
   <div class="info-sub">第十九届“挑战杯”揭榜挂帅擂台赛人工智能领域主擂台赛特等奖</div>
 </div>
@@ -318,10 +317,11 @@ Honors & Student Supervision
 </div>
 
 
+
 Academic Services
 ====
 <div class="service-row">
-  <span class="service-label">Guest Editor:</span> Special Issue on <i>"Trustworthy AI for Large Models and Security Systems"</i>, [请填入期刊名].
+  <span class="service-label">Guest Editor:</span> Special Issue on <i>"Trustworthy AI for Large Models and Security Systems"</i>, electronic. (CAS Q3)
 </div>
 
 <div class="service-row">
