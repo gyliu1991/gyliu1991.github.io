@@ -86,9 +86,10 @@ Academic Services
 
 
 Invited Talks
-====
 * **Invited Speaker**, *2026 IEEE 26th International Conference on Communication Technology (IEEE ICCT 2026)*, Zhuhai, China, Oct. 2026.
+* **Invited Talk**, *"Research on Efficient Unlearning Mechanisms for Training Data in AI Models" (人工智能模型中训练数据高效遗忘机制的研究)*, School of Artificial Intelligence, Hubei University, Wuhan, China, Jun. 2025.
 * **Invited Speaker**, *2024 10th International Conference on Computing and Data Engineering (ICCDE 2024)*, Bangkok, Thailand, Jan. 2024.
+
 
 
 Prospective Students
