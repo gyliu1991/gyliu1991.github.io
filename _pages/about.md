@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 I am an Assistant Professor at the School of Electronic Information and Communications, Huazhong University of Science and Technology (教育部海外博士后引才专项计划项目入选者(回国工作层次)). I am also listed among the World's Top 2% Scientists (Stanford/Elsevier, 2026) and serve on the Technical Committee on Artificial Intelligence and Security of CAAI. 
-At present, I maintain long-term academic cooperation and joint research work with [Prof. Chen Wang](https://www.chenwang.net.cn/). Before my current position, I was a Post-Doctoral Researcher with the School of Computing Science, Simon Fraser University, BC, Canada, advised by Prof. Jiangchuan Liu (Fellow of The Canadian Academy of Engineering, IEEE Fellow). I obtained my Ph.D. from the School of Electronic Information and Communications, Huazhong University of Science and Technology, Wuhan, China in 2021, advised by Prof. Hongbo Jiang (Member of Academia Europaea, IET Fellow) and Prof. Chen Wang. I received my B.E. from the School of Electronic Information and Communications, Huazhong University of Science and Technology in 2017.
+At present, I maintain long-term academic cooperation and joint research work with [Prof. Chen Wang](https://www.chenwang.net.cn/). Before my current position, I was a Post-Doctoral Researcher with the School of Computing Science, Simon Fraser University, BC, Canada, advised by Prof. Jiangchuan Liu (Fellow of The Canadian Academy of Engineering, IEEE Fellow). I obtained my Ph.D. from the School of Electronic Information and Communications, Huazhong University of Science and Technology, Wuhan, China in 2021, advised by Prof. Hongbo Jiang (Member of Academia Europaea, IET Fellow) and Prof. Chen Wang. I received my B.E. from the School of Electronic Information and Communications, Huazhong University of Science and Technology in 2015.
 
 What’s New
 ====
@@ -39,7 +39,7 @@ What’s New
 
 [5/2025] Our paper “From Expansion to Retraction: Long-tailed Machine Unlearning via Boundary Manipulation” got accepted in [ACM KDD](https://kdd2025.kdd.org/) !
 
-[5/2025] Our paper “Decoupling Memories, Muting Neurons: Towards Practical Machine Unlearning for Large Language Models” got accepted in [ACL Fingings](https://2025.aclweb.org/) !
+[5/2025] Our paper “Decoupling Memories, Muting Neurons: Towards Practical Machine Unlearning for Large Language Models” got accepted in [ACL Findings](https://2025.aclweb.org/) !
 
 [4/2025] Our paper “Poisoning as a Post-Protection: Mitigating Membership Privacy Leakage From Gradient and Prediction of Federated Models” got accepted in [IEEE TDSC](https://gyliu1991.github.io/) !
 
