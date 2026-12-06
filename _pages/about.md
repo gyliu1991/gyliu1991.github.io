@@ -67,22 +67,35 @@ redirect_from:
     color: #334e68;
   }
 
-  /* 3. 研究方向卡片 */
+/* 3. 研究方向卡片：三列等高网格 */
+  .research-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-top: 12px;
+    margin-bottom: 16px;
+  }
+  @media (max-width: 768px) {
+    .research-grid {
+      grid-template-columns: 1fr; /* 手机端自动变竖排 */
+    }
+  }
   .research-card {
     background-color: #f9fafb;
-    border-left: 3px solid #627d98;
-    border-radius: 4px;
-    padding: 12px 16px;
-    margin-bottom: 12px;
-    line-height: 1.6;
-    font-size: 0.93em;
+    border: 1px solid #e6ebf1;
+    border-top: 3px solid #627d98; /* 改成顶部淡雾蓝细边，更适合并排 */
+    border-radius: 6px;
+    padding: 14px 16px;
+    line-height: 1.55;
+    font-size: 0.88em;
     color: #486581;
   }
   .research-title {
     font-weight: 600;
     color: #243b53;
-    margin-bottom: 4px;
-    font-size: 1.01em;
+    margin-bottom: 8px;
+    font-size: 1.02em;
+    line-height: 1.35;
   }
 
   /* 4. 论文 & 通用信息卡片 */
@@ -160,20 +173,23 @@ Research Areas
 ====
 My research aims to build **trustworthy, privacy-preserving, and resilient AI systems**, with a current focus on three interconnected pillars:
 
-<div class="research-card">
-  <div class="research-title">Machine Unlearning &amp; Privacy for Foundation Models</div>
-  Developing practical, scalable, and utility-preserving unlearning mechanisms for LLMs, VLMs, and federated systems, including token-level selective unlearning and cross-scale transferable unlearning.
+<div class="research-grid">
+  <div class="research-card">
+    <div class="research-title">Machine Unlearning &amp; Privacy for Foundation Models</div>
+    Developing scalable, utility-preserving unlearning for LLMs, VLMs, and federated systems, including token-level selective and cross-scale transferable unlearning.
+  </div>
+
+  <div class="research-card">
+    <div class="research-title">Trustworthy &amp; Secure AI Agents</div>
+    Investigating privacy and security vulnerabilities in modern AI pipelines, including inference-time membership inference, agent memory poisoning, and multimodal robustness.
+  </div>
+
+  <div class="research-card">
+    <div class="research-title">Model IP Protection &amp; Content Authenticity</div>
+    Designing embedding-free, black-box model fingerprinting for IP protection, alongside cross-level synthetic audio (deepfake) detection for LLM-driven generative models.
+  </div>
 </div>
 
-<div class="research-card">
-  <div class="research-title">Trustworthy &amp; Secure AI Agents</div>
-  Investigating privacy leakage and security vulnerabilities in modern AI pipelines, including inference-time context membership inference, AI agent memory privacy/poisoning, and adversarial robustness in multimodal models.
-</div>
-
-<div class="research-card">
-  <div class="research-title">Model IP Protection &amp; Content Authenticity</div>
-  Designing embedding-free and black-box model fingerprinting for intellectual property protection, as well as cross-level synthetic audio (deepfake) detection for LLM-driven generative models.
-</div>
 
 
 
