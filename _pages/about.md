@@ -72,15 +72,18 @@ Honors & Student Supervision
 
 Academic Services
 ====
-* **Technical Committee:** Member, Technical Committee on Artificial Intelligence and Security, Chinese Association for Artificial Intelligence (CAAI), 2025 – Present.
+* **Senior Program Committee (SPC) Member:** AAAI 2027.
+* **Program Committee (PC) Member:** WWW 2027, USENIX Security 2026, CVPR 2026, IWCMC 2026.
+* **Regular Reviewer:**
+  * *Conferences:* NeurIPS 2025, ICML 2026, ACM KDD 2025, ACM MM 2025, ACL / ARR.
+  * *Journals:* IEEE TIFS, IEEE TDSC, IEEE TMC.
 * **Session Chair:**
   * 2026 IEEE 26th International Conference on Communication Technology (IEEE ICCT 2026), Zhuhai, China, Oct. 2026.
   * 2026 IEEE/CIC International Conference on Communications in China (ICCC 2026), Wuhan, China, 2026.
-* **Program Committee (PC) Member:** AAAI 2026, IWCMC 2026.
-* **Regular Reviewer:**
-  * *Conferences:* NeurIPS, ICML, CVPR, *ACL / ARR.
-  * *Journals:* IEEE Transactions on Dependable and Secure Computing (TDSC), IEEE Transactions on Mobile Computing (TMC).
+* **Guest Editor:** Special Issue on *"Trustworthy AI for Large Models and Security Systems"*, *electronics* (中科院 3 区期刊).
+* **Technical Committee:** Member, Technical Committee on Artificial Intelligence and Security, Chinese Association for Artificial Intelligence (CAAI), 2025 – Present.
 * **Professional Memberships:** Member of IEEE, ACM, CAAI, and CCF.
+
 
 Invited Talks
 ====
