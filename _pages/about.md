@@ -233,21 +233,21 @@ Research Grants
 ====
 <div class="info-item">
   <span class="badge badge-venue">Task Co-PI</span>
-  <span class="badge badge-soft">2027 – 2030</span>
+  <span class="badge badge-soft">2027 – 2029</span>
   <span class="info-title">National Natural Science Foundation of China (NSFC) – NSAF Joint Program</span>
   <div class="info-sub">Grant No. U2630218</div>
 </div>
 
 <div class="info-item">
   <span class="badge badge-ccf">PI</span>
-  <span class="badge badge-soft">[起止年份]</span>
+  <span class="badge badge-soft">2026 - 2028</span>
   <span class="info-title">National Natural Science Foundation of China (NSFC) – Youth Program</span>
   <div class="info-sub">Grant No. 62506138</div>
 </div>
 
 <div class="info-item">
   <span class="badge badge-venue">Key Participant</span>
-  <span class="badge badge-soft">2025 – [结束年份]</span>
+  <span class="badge badge-soft">2025 – 2027</span>
   <span class="info-title">Key R&amp;D Program of Hubei Province (International Science &amp; Technology Cooperation)</span>
   <div class="info-sub">Grant No. 2025EHA033</div>
 </div>
