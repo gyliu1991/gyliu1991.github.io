@@ -10,7 +10,7 @@
 locale                   : "en-US"
 title                    : "Gaoyang Liu (刘高扬)"
 title_separator          : "-"
-name                     : &name "Your Name"
+name                     : &name "Gaoyang Liu"
 description              : &description "personal description"
 url                      : https://gyliu1991.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
