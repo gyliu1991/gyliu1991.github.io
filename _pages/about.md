@@ -22,11 +22,12 @@ redirect_from:
   .badge-ccf   { background-color: #c0392b; color: #ffffff; }
   .badge-top   { background-color: #d35400; color: #ffffff; }
 
-  /* 2. 新闻动态滚动框 */
+/* 2. 新闻动态滚动框 */
   .news-box {
     max-height: 220px;
     overflow-y: auto;
     padding: 12px 16px;
+    margin-bottom: 28px; /* 新增这一行，拉大与下方 Research Areas 的距离 */
     background-color: #f8f9fa;
     border-left: 4px solid #1f4e79;
     border-radius: 4px;
