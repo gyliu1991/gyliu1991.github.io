@@ -8,80 +8,109 @@ redirect_from:
 ---
 
 <style>
-  /* 全局二级标题间距 */
+  /* 全局二级标题：克制优雅的留白与极细分割线 */
   .page__content h2 {
-    margin-top: 2em;
+    margin-top: 2.2em;
     padding-bottom: 6px;
-    border-bottom: 1px solid #eaecef;
+    border-bottom: 1px solid #e6ebf1;
+    color: #243b53;
+    font-weight: 600;
   }
 
-  /* 1. 胶囊标签样式 */
+  /* 1. 淡雅轻胶囊标签（浅底 + 低饱和深字 + 极细描边） */
   .badge {
     display: inline-block;
-    padding: 2px 7px;
-    font-size: 0.76em;
+    padding: 1px 7px;
+    font-size: 0.74em;
     font-weight: 600;
     border-radius: 4px;
     margin-right: 4px;
     vertical-align: middle;
+    letter-spacing: 0.2px;
   }
-  .badge-venue { background-color: #1f4e79; color: #ffffff; }
-  .badge-ccf   { background-color: #c0392b; color: #ffffff; }
-  .badge-top   { background-color: #d35400; color: #ffffff; }
-  .badge-soft  { background-color: #e8f0fe; color: #1f4e79; }
+  /* 顶会/顶刊/角色：淡雾蓝 */
+  .badge-venue {
+    background-color: #eef3f8;
+    color: #334e68;
+    border: 1px solid #d5e1ed;
+  }
+  /* CCF-A / 核心头衔：莫兰迪绛红（保留重点但不刺眼） */
+  .badge-ccf {
+    background-color: #fcf2f2;
+    color: #9e3a3a;
+    border: 1px solid #f0d8d8;
+  }
+  /* 一区/高引/特等奖：暖雅琥珀棕 */
+  .badge-top {
+    background-color: #fbf6ec;
+    color: #8f5f28;
+    border: 1px solid #ede0c8;
+  }
+  /* 年份/次级标签：素雅灰蓝 */
+  .badge-soft {
+    background-color: #f4f6f8;
+    color: #52606d;
+    border: 1px solid #e2e8f0;
+  }
 
-  /* 2. 新闻动态滚动框 */
+  /* 2. 新闻动态滚动框：极淡灰底 + 雾霾蓝细边 */
   .news-box {
     max-height: 220px;
     overflow-y: auto;
-    padding: 12px 16px;
+    padding: 14px 18px;
     margin-bottom: 28px;
-    background-color: #f8f9fa;
-    border-left: 4px solid #1f4e79;
+    background-color: #f9fafb;
+    border-left: 3px solid #627d98;
     border-radius: 4px;
     font-size: 0.92em;
-    line-height: 1.6;
+    line-height: 1.65;
+    color: #334e68;
   }
 
   /* 3. 研究方向卡片 */
   .research-card {
-    background-color: #f8f9fa;
-    border-left: 4px solid #1f4e79;
+    background-color: #f9fafb;
+    border-left: 3px solid #627d98;
     border-radius: 4px;
     padding: 12px 16px;
     margin-bottom: 12px;
-    line-height: 1.55;
+    line-height: 1.6;
     font-size: 0.93em;
+    color: #486581;
   }
   .research-title {
-    font-weight: 700;
-    color: #1f4e79;
+    font-weight: 600;
+    color: #243b53;
     margin-bottom: 4px;
-    font-size: 1.02em;
+    font-size: 1.01em;
   }
 
   /* 4. 论文 & 通用信息卡片 */
   .pub-item, .info-item {
-    margin-bottom: 13px;
-    padding-left: 12px;
-    border-left: 3px solid #e0e4e8;
+    margin-bottom: 14px;
+    padding-left: 14px;
+    border-left: 2px solid #e2e8f0;
     line-height: 1.55;
   }
-  .pub-title, .info-title { font-weight: 600; color: #222222; }
-  .pub-authors, .info-sub { font-size: 0.9em; color: #555555; margin-top: 2px; }
-  .pub-venue { font-size: 0.9em; color: #333333; margin-top: 2px; }
+  .pub-title, .info-title { font-weight: 600; color: #1e293b; }
+  .pub-authors, .info-sub { font-size: 0.89em; color: #64748b; margin-top: 2px; }
+  .pub-venue { font-size: 0.89em; color: #475569; margin-top: 2px; }
 
-  /* 5. 学术服务分组条 */
+  /* 5. 学术服务分组条（已含向右缩进） */
   .service-row {
     margin-bottom: 10px;
-    line-height: 1.6;
-    font-size: 0.94em;
+    padding-left: 14px;
+    border-left: 2px solid #e2e8f0;
+    line-height: 1.65;
+    font-size: 0.93em;
+    color: #334e68;
   }
   .service-label {
-    font-weight: 700;
-    color: #1f4e79;
+    font-weight: 600;
+    color: #243b53;
   }
 </style>
+
 
 
 
