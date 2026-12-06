@@ -54,7 +54,51 @@ My research aims to build **trustworthy, privacy-preserving, and resilient AI sy
 * **Trustworthy & Secure AI Agents:** Investigating privacy leakage and security vulnerabilities in modern AI pipelines, including inference-time context membership inference, AI agent memory privacy/poisoning, and adversarial robustness in multimodal models.
 * **Model IP Protection & Content Authenticity:** Designing embedding-free and black-box model fingerprinting for intellectual property protection, as well as cross-level synthetic audio (deepfake) detection for LLM-driven generative models.
 
----
+
+Selected Publications
+====
+*(Full list available on [Publications](/publications/) and [Google Scholar](https://scholar.google.com/citations?user=S-wWZmwAAAAJ). `*` denotes Corresponding Author.)*
+
+* **[ICML 2026]** Fingerprinting Pre-trained Encoders under Arbitrary Downstream Fine-Tuning via Adversarial Shifting  
+  Tianlong Xu, Zixiong Wang, Lishuai Hou, **Gaoyang Liu\***, Chen Wang, Xiaoyi Fan  
+  *International Conference on Machine Learning (ICML)*, 2026. **`[CCF-A]`**
+
+* **[IEEE TDSC 2026]** Manipulating Multimodal Neurons: A Semantically Guided Adversarial Attack Against Open-Vocabulary Object Detection  
+  Liangbo Hou, Zishan Nie, **Gaoyang Liu\***, Yuhao Zhang, Zhenkai Yang, Xinyi Yang, Kai Peng  
+  *IEEE Transactions on Dependable and Secure Computing (TDSC)*, 2026. **`[CCF-A / CAS Q1 TOP]`**
+
+* **[IEEE TDSC 2026]** Black-Box Membership Inference Attacks against Contrastive Learning via Aggressive Data Augmentations  
+  Zixiong Wang, Lishuai Hou, **Gaoyang Liu\***, Jianfeng Lu, Desheng Wang, Ahmed M. Abdelmoniem, Chen Wang  
+  *IEEE Transactions on Dependable and Secure Computing (TDSC)*, 2026. **`[CCF-A / CAS Q1 TOP]`**
+
+* **[ACM CCS 2025]** Prototype Surgery: Tailoring Neural Prototypes via Soft Labels for Efficient Machine Unlearning  
+  **Gaoyang Liu**, Xijie Wang, Zixiong Wang, Chen Wang, Ahmed M. Abdelmoniem, Desheng Wang  
+  *ACM Conference on Computer and Communications Security (CCS)*, 2025. **`[CCF-A]`**
+
+* **[ACM KDD 2025]** Breaking the Boundary Barrier: Robust Model Fingerprinting via Unlearnable Examples in Model-Parameter Space  
+  Tianlong Xu, Zixiong Wang, **Gaoyang Liu\***, Jian Chen, Ahmed M. Abdelmoniem, Chen Wang  
+  *ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)*, 2025. **`[CCF-A]`**
+
+* **[ACM KDD 2025]** From Expansion to Retraction: Long-tailed Machine Unlearning via Boundary Manipulation  
+  Min Chen, Weizhuo Gao, **Gaoyang Liu**, Chen Wang, Ahmed M. Abdelmoniem, Kai Peng  
+  *ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)*, 2025. **`[CCF-A]`**
+
+* **[IEEE TDSC 2025]** Poisoning as a Post-Protection: Mitigating Membership Privacy Leakage From Gradient and Prediction of Federated Models  
+  **Gaoyang Liu**, Tianlong Xu, Yang Yang, Ahmed M. Abdelmoniem, Chen Wang, Jiangchuan Liu  
+  *IEEE Transactions on Dependable and Secure Computing (TDSC)*, 2025. **`[CCF-A / CAS Q1 TOP]`**
+
+* **[NeurIPS 2024]** United We Stand, Divided We Fall: Fingerprinting Deep Neural Networks via Adversarial Trajectories  
+  Tianlong Xu, Chen Wang, **Gaoyang Liu\***, Yang Yang, Kai Peng, Wei Liu  
+  *Advances in Neural Information Processing Systems (NeurIPS)*, 2024. **`[CCF-A]`**
+
+* **[Nature Machine Intelligence 2024]** Shielding Sensitive Medical Imaging Data  
+  **Gaoyang Liu**, Chen Wang, Tian Xia  
+  *Nature Machine Intelligence (News & Views)*, 2024. **`[Nature Portfolio]`**
+
+* **[IEEE/ACM IWQoS 2021]** FedEraser: Enabling Efficient Client-Level Data Removal From Federated Learning Models  
+  **Gaoyang Liu**, Xiaoqiang Ma, Yang Yang, Chen Wang, Jiangchuan Liu  
+  *IEEE/ACM International Symposium on Quality of Service (IWQoS)*, 2021. **`[490+ Citations / Pioneering Work in Federated Unlearning]`**
+
 
 Research Grants
 ====
