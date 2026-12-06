@@ -74,12 +74,9 @@ redirect_from:
   /* 5. 学术服务分组条 */
   .service-row {
     margin-bottom: 10px;
+    padding-left: 16px; /* 向右缩进，觉得不够宽可以调成 20px */
     line-height: 1.6;
     font-size: 0.94em;
-  }
-  .service-label {
-    font-weight: 700;
-    color: #1f4e79;
   }
 </style>
 
