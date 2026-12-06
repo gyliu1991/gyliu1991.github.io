@@ -6,6 +6,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
+
 <style>
   /* 全局二级标题间距 */
   .page__content h2 {
@@ -24,10 +25,10 @@ redirect_from:
     margin-right: 4px;
     vertical-align: middle;
   }
-  .badge-venue { background-color: #1f4e79; color: #ffffff; } /* 深海蓝：会议/角色/年份 */
-  .badge-ccf   { background-color: #c0392b; color: #ffffff; } /* 暗红：CCF-A / 核心头衔 */
-  .badge-top   { background-color: #d35400; color: #ffffff; } /* 暖橙：一区/高引/特等奖 */
-  .badge-soft  { background-color: #e8f0fe; color: #1f4e79; } /* 浅蓝底：次级标签/时间 */
+  .badge-venue { background-color: #1f4e79; color: #ffffff; }
+  .badge-ccf   { background-color: #c0392b; color: #ffffff; }
+  .badge-top   { background-color: #d35400; color: #ffffff; }
+  .badge-soft  { background-color: #e8f0fe; color: #1f4e79; }
 
   /* 2. 新闻动态滚动框 */
   .news-box {
@@ -81,6 +82,7 @@ redirect_from:
     color: #1f4e79;
   }
 </style>
+
 
 
 I am an Assistant Professor at the School of Electronic Information and Communications, Huazhong University of Science and Technology (HUST), and a recipient of the MOE Overseas Postdoctoral Talent Introduction Program (教育部海外博士后引才专项计划项目入选者（回国工作层次）). Prior to joining HUST, I was a Postdoctoral Researcher at Simon Fraser University (SFU), Canada, working with Prof. Jiangchuan Liu (IEEE Fellow, Fellow of The Canadian Academy of Engineering). I received my Ph.D. (2021) and B.E. (2015) from HUST, advised by Prof. Hongbo Jiang (Member of Academia Europaea, IET Fellow) and Prof. Chen Wang.
