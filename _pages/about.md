@@ -1,33 +1,32 @@
----
-permalink: /
-title: "About Me"
-author_profile: true
-redirect_from: 
-  - /about/
-  - /about.html
----
-
 <style>
+  /* 全局二级标题间距 */
+  .page__content h2 {
+    margin-top: 2em;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #eaecef;
+  }
+
   /* 1. 胶囊标签样式 */
   .badge {
     display: inline-block;
     padding: 2px 7px;
-    font-size: 0.78em;
+    font-size: 0.76em;
     font-weight: 600;
     border-radius: 4px;
     margin-right: 4px;
     vertical-align: middle;
   }
-  .badge-venue { background-color: #1f4e79; color: #ffffff; }
-  .badge-ccf   { background-color: #c0392b; color: #ffffff; }
-  .badge-top   { background-color: #d35400; color: #ffffff; }
+  .badge-venue { background-color: #1f4e79; color: #ffffff; } /* 深海蓝：会议/角色/年份 */
+  .badge-ccf   { background-color: #c0392b; color: #ffffff; } /* 暗红：CCF-A / 核心头衔 */
+  .badge-top   { background-color: #d35400; color: #ffffff; } /* 暖橙：一区/高引/特等奖 */
+  .badge-soft  { background-color: #e8f0fe; color: #1f4e79; } /* 浅蓝底：次级标签/时间 */
 
-/* 2. 新闻动态滚动框 */
+  /* 2. 新闻动态滚动框 */
   .news-box {
     max-height: 220px;
     overflow-y: auto;
     padding: 12px 16px;
-    margin-bottom: 28px; /* 新增这一行，拉大与下方 Research Areas 的距离 */
+    margin-bottom: 28px;
     background-color: #f8f9fa;
     border-left: 4px solid #1f4e79;
     border-radius: 4px;
@@ -35,17 +34,46 @@ redirect_from:
     line-height: 1.6;
   }
 
-  /* 3. 论文卡片样式 */
-  .pub-item {
-    margin-bottom: 14px;
+  /* 3. 研究方向卡片 */
+  .research-card {
+    background-color: #f8f9fa;
+    border-left: 4px solid #1f4e79;
+    border-radius: 4px;
+    padding: 12px 16px;
+    margin-bottom: 12px;
+    line-height: 1.55;
+    font-size: 0.93em;
+  }
+  .research-title {
+    font-weight: 700;
+    color: #1f4e79;
+    margin-bottom: 4px;
+    font-size: 1.02em;
+  }
+
+  /* 4. 论文 & 通用信息卡片 */
+  .pub-item, .info-item {
+    margin-bottom: 13px;
     padding-left: 12px;
     border-left: 3px solid #e0e4e8;
-    line-height: 1.5;
+    line-height: 1.55;
   }
-  .pub-title { font-weight: 600; color: #222222; }
-  .pub-authors { font-size: 0.9em; color: #555555; margin-top: 2px; }
+  .pub-title, .info-title { font-weight: 600; color: #222222; }
+  .pub-authors, .info-sub { font-size: 0.9em; color: #555555; margin-top: 2px; }
   .pub-venue { font-size: 0.9em; color: #333333; margin-top: 2px; }
+
+  /* 5. 学术服务分组条 */
+  .service-row {
+    margin-bottom: 10px;
+    line-height: 1.6;
+    font-size: 0.94em;
+  }
+  .service-label {
+    font-weight: 700;
+    color: #1f4e79;
+  }
 </style>
+
 
 I am an Assistant Professor at the School of Electronic Information and Communications, Huazhong University of Science and Technology (HUST), and a recipient of the MOE Overseas Postdoctoral Talent Introduction Program (教育部海外博士后引才专项计划项目入选者（回国工作层次）). Prior to joining HUST, I was a Postdoctoral Researcher at Simon Fraser University (SFU), Canada, working with Prof. Jiangchuan Liu (IEEE Fellow, Fellow of The Canadian Academy of Engineering). I received my Ph.D. (2021) and B.E. (2015) from HUST, advised by Prof. Hongbo Jiang (Member of Academia Europaea, IET Fellow) and Prof. Chen Wang.
 
@@ -88,13 +116,26 @@ What’s New
 [3/2025] Our paper “Prototype Surgery: Tailoring Neural Prototypes via Soft Labels for Efficient Machine Unlearning” got accepted in [ACM CCS](https://www.sigsac.org/ccs/CCS2025/) 2025!
 </div>
 
+
 Research Areas
 ====
 My research aims to build **trustworthy, privacy-preserving, and resilient AI systems**, with a current focus on three interconnected pillars:
 
-* **Machine Unlearning & Privacy for Foundation Models:** Developing practical, scalable, and utility-preserving unlearning mechanisms for LLMs, VLMs, and federated systems, including token-level selective unlearning and cross-scale transferable unlearning.
-* **Trustworthy & Secure AI Agents:** Investigating privacy leakage and security vulnerabilities in modern AI pipelines, including inference-time context membership inference, AI agent memory privacy/poisoning, and adversarial robustness in multimodal models.
-* **Model IP Protection & Content Authenticity:** Designing embedding-free and black-box model fingerprinting for intellectual property protection, as well as cross-level synthetic audio (deepfake) detection for LLM-driven generative models.
+<div class="research-card">
+  <div class="research-title">Machine Unlearning &amp; Privacy for Foundation Models</div>
+  Developing practical, scalable, and utility-preserving unlearning mechanisms for LLMs, VLMs, and federated systems, including token-level selective unlearning and cross-scale transferable unlearning.
+</div>
+
+<div class="research-card">
+  <div class="research-title">Trustworthy &amp; Secure AI Agents</div>
+  Investigating privacy leakage and security vulnerabilities in modern AI pipelines, including inference-time context membership inference, AI agent memory privacy/poisoning, and adversarial robustness in multimodal models.
+</div>
+
+<div class="research-card">
+  <div class="research-title">Model IP Protection &amp; Content Authenticity</div>
+  Designing embedding-free and black-box model fingerprinting for intellectual property protection, as well as cross-level synthetic audio (deepfake) detection for LLM-driven generative models.
+</div>
+
 
 
 Selected Publications
@@ -187,41 +228,117 @@ Selected Publications
 
 
 
+
 Research Grants
 ====
-* National Natural Science Foundation of China (NSAF Joint Program), No.U2630218, 1/2027-12/2030, Task Co-Investigator
-* Ministry of Education Overseas Postdoctoral Talent Introduction Program (Return-to-China Track), PI
-* National Natural Science Foundation of China (Youth Program), No.62506138, 1/2026-12/2028, PI
-* Department of Science and Technology of Hubei Province (Regional Science and Technology Innovation Program - International S&T Cooperation), No. 2025EHA033, 8/2025-7/2027, PI
+<div class="info-item">
+  <span class="badge badge-venue">Task Co-PI</span>
+  <span class="badge badge-soft">2027 – 2030</span>
+  <span class="info-title">National Natural Science Foundation of China (NSFC) – NSAF Joint Program</span>
+  <div class="info-sub">Grant No. U2630218</div>
+</div>
+
+<div class="info-item">
+  <span class="badge badge-ccf">PI</span>
+  <span class="badge badge-soft">[起止年份]</span>
+  <span class="info-title">National Natural Science Foundation of China (NSFC) – Youth Program</span>
+  <div class="info-sub">Grant No. 62506138</div>
+</div>
+
+<div class="info-item">
+  <span class="badge badge-venue">Key Participant</span>
+  <span class="badge badge-soft">2025 – [结束年份]</span>
+  <span class="info-title">Key R&amp;D Program of Hubei Province (International Science &amp; Technology Cooperation)</span>
+  <div class="info-sub">Grant No. 2025EHA033</div>
+</div>
+
 
 Honors & Student Supervision
 ====
-* **World's Top 2% Scientists**, Stanford University / Elsevier, 2026.
-* **MOE Overseas Postdoctoral Talent Introduction Program** (教育部海外博士后引才专项计划项目入选者（回国工作层次）).
-* **National Grand Prize (Advisor)**, AI Special Track, 19th "Challenge Cup" National Competition (第十九届“挑战杯”揭榜挂帅擂台赛人工智能领域主擂台赛特等奖), 2025.
-* **National Finalist (Advisor)**, 1st National College Student Artificial Intelligence Security Competition, 2025.
+<div class="info-item">
+  <span class="badge badge-top">2026</span>
+  <span class="info-title">World's Top 2% Scientists</span>
+  <div class="info-sub">Stanford University / Elsevier</div>
+</div>
+
+<div class="info-item">
+  <span class="badge badge-ccf">Talent Program</span>
+  <span class="info-title">MOE Overseas Postdoctoral Talent Introduction Program</span>
+  <div class="info-sub">教育部海外博士后引才专项计划项目入选者（回国工作层次）</div>
+</div>
+
+<div class="info-item">
+  <span class="badge badge-top">2025 · Advisor</span>
+  <span class="info-title">National Grand Prize, AI Special Track, 19th "Challenge Cup" National Competition</span>
+  <div class="info-sub">第十九届“挑战杯”揭榜挂帅擂台赛人工智能领域主擂台赛特等奖</div>
+</div>
+
+<div class="info-item">
+  <span class="badge badge-venue">2025 · Advisor</span>
+  <span class="info-title">National Finalist, 1st National College Student Artificial Intelligence Security Competition</span>
+</div>
+
 
 Academic Services
 ====
-* **Senior Program Committee (SPC) Member:** AAAI 2027.
-* **Program Committee (PC) Member:** WWW 2027, USENIX Security 2026, CVPR 2026, IWCMC 2026.
-* **Regular Reviewer:**
-  * *Conferences:* NeurIPS 2025, ICML 2026, ACM KDD 2025, ACM MM 2025, ACL / ARR.
-  * *Journals:* IEEE TIFS, IEEE TDSC, IEEE TMC.
-* **Session Chair:**
-  * 2026 IEEE 26th International Conference on Communication Technology (IEEE ICCT 2026), Zhuhai, China, Oct. 2026.
-  * 2026 IEEE/CIC International Conference on Communications in China (ICCC 2026), Wuhan, China, 2026.
-* **Guest Editor:** Special Issue on *"Trustworthy AI for Large Models and Security Systems"*, *electronics* (中科院 3 区期刊).
-* **Technical Committee:** Member, Technical Committee on Artificial Intelligence and Security, Chinese Association for Artificial Intelligence (CAAI), 2025 – Present.
-* **Professional Memberships:** Member of IEEE, ACM, CAAI, and CCF.
+<div class="service-row">
+  <span class="service-label">Guest Editor:</span> Special Issue on <i>"Trustworthy AI for Large Models and Security Systems"</i>, [请填入期刊名].
+</div>
 
+<div class="service-row">
+  <span class="service-label">Technical Committee:</span> Member, Technical Committee on Artificial Intelligence and Security, Chinese Association for Artificial Intelligence (CAAI), 2025 – Present.
+</div>
+
+<div class="service-row">
+  <span class="service-label">Senior Program Committee (SPC):</span>
+  <span class="badge badge-ccf">AAAI 2027</span>
+</div>
+
+<div class="service-row">
+  <span class="service-label">Program Committee (PC):</span>
+  <span class="badge badge-ccf">USENIX Security 2026</span>
+  <span class="badge badge-venue">AAAI 2026</span>
+  <span class="badge badge-venue">CVPR 2026</span>
+  <span class="badge badge-soft">IWCMC 2026</span>
+</div>
+
+<div class="service-row">
+  <span class="service-label">Session Chair:</span>
+  IEEE ICCT 2026 (Zhuhai, China) · IEEE/CIC ICCC 2026 (Wuhan, China)
+</div>
+
+<div class="service-row">
+  <span class="service-label">Regular Reviewer:</span><br>
+  • <i>Conferences:</i> NeurIPS, ICML, CVPR, ACM KDD, ACM MM, *ACL / ARR<br>
+  • <i>Journals:</i> IEEE TDSC, IEEE TMC
+</div>
+
+<div class="service-row">
+  <span class="service-label">Professional Memberships:</span> Member of IEEE, ACM, CAAI, and CCF.
+</div>
 
 Invited Talks
-====
-* **Invited Speaker**, *2026 IEEE 26th International Conference on Communication Technology (IEEE ICCT 2026)*, Zhuhai, China, Oct. 2026.
-* **Invited Talk**, *"Research on Efficient Unlearning Mechanisms for Training Data in AI Models" (人工智能模型中训练数据高效遗忘机制的研究)*, School of Artificial Intelligence, Hubei University, Wuhan, China, Jun. 2025.
-* **Invited Speaker**, *2024 10th International Conference on Computing and Data Engineering (ICCDE 2024)*, Bangkok, Thailand, Jan. 2024.
+===
+<div class="info-item">
+  <span class="badge badge-soft">Oct. 2026</span>
+  <span class="badge badge-venue">Invited Speaker</span>
+  <span class="info-title">2026 IEEE 26th International Conference on Communication Technology (IEEE ICCT 2026)</span>
+  <div class="info-sub">Zhuhai, China</div>
+</div>
 
+<div class="info-item">
+  <span class="badge badge-soft">Jun. 2025</span>
+  <span class="badge badge-venue">Invited Talk</span>
+  <span class="info-title">Research on Efficient Unlearning Mechanisms for Training Data in AI Models (人工智能模型中训练数据高效遗忘机制的研究)</span>
+  <div class="info-sub">School of Artificial Intelligence, Hubei University, Wuhan, China</div>
+</div>
+
+<div class="info-item">
+  <span class="badge badge-soft">Jan. 2024</span>
+  <span class="badge badge-venue">Invited Speaker</span>
+  <span class="info-title">2024 10th International Conference on Computing and Data Engineering (ICCDE 2024)</span>
+  <div class="info-sub">Bangkok, Thailand</div>
+</div>
 
 
 Prospective Students
