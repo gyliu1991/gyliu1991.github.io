@@ -7,12 +7,52 @@ redirect_from:
   - /about.html
 ---
 
+<style>
+  /* 1. 胶囊标签样式 */
+  .badge {
+    display: inline-block;
+    padding: 2px 7px;
+    font-size: 0.78em;
+    font-weight: 600;
+    border-radius: 4px;
+    margin-right: 4px;
+    vertical-align: middle;
+  }
+  .badge-venue { background-color: #1f4e79; color: #ffffff; }
+  .badge-ccf   { background-color: #c0392b; color: #ffffff; }
+  .badge-top   { background-color: #d35400; color: #ffffff; }
+
+  /* 2. 新闻动态滚动框 */
+  .news-box {
+    max-height: 220px;
+    overflow-y: auto;
+    padding: 12px 16px;
+    background-color: #f8f9fa;
+    border-left: 4px solid #1f4e79;
+    border-radius: 4px;
+    font-size: 0.92em;
+    line-height: 1.6;
+  }
+
+  /* 3. 论文卡片样式 */
+  .pub-item {
+    margin-bottom: 14px;
+    padding-left: 12px;
+    border-left: 3px solid #e0e4e8;
+    line-height: 1.5;
+  }
+  .pub-title { font-weight: 600; color: #222222; }
+  .pub-authors { font-size: 0.9em; color: #555555; margin-top: 2px; }
+  .pub-venue { font-size: 0.9em; color: #333333; margin-top: 2px; }
+</style>
+
 I am an Assistant Professor at the School of Electronic Information and Communications, Huazhong University of Science and Technology (HUST), and a recipient of the MOE Overseas Postdoctoral Talent Introduction Program (教育部海外博士后引才专项计划项目入选者（回国工作层次）). Prior to joining HUST, I was a Postdoctoral Researcher at Simon Fraser University (SFU), Canada, working with Prof. Jiangchuan Liu (IEEE Fellow, Fellow of The Canadian Academy of Engineering). I received my Ph.D. (2021) and B.E. (2015) from HUST, advised by Prof. Hongbo Jiang (Member of Academia Europaea, IET Fellow) and Prof. Chen Wang.
 
 My research focuses on Trustworthy AI, LLM/Agent Security, and Machine Unlearning. I have published extensively in top-tier venues including ACM CCS, ICML, ACM KDD, CVPR, ACL Findings, IEEE TIFS, and IEEE TDSC, with over 2,300 citations on Google Scholar. I am recognized among the World's Top 2% Scientists (Stanford/Elsevier, 2026), and am a member of IEEE, ACM, CAAI, and CCF. I also serve on the CAAI Technical Committee on AI and Security, and act as a Guest Editor and regular reviewer for leading venues such as USENIX Security, CVPR, ICML, ICLR, AAAI, NeurIPS, ICML, CVPR, IEEE TDSC, and IEEE TMC. 
 
 What’s New
 ====
+<div class="news-box" markdown="1">
 [11/2026] Our project funded by the National Natural Science Foundation of China (NSAF Joint Program, No. U2630218, 01/2027–12/2030) got approved, where I will serve as CO-Investigator!
 
 [10/2026] Our paper “Manipulating Multimodal Neurons: A Semantically Guided Adversarial Attack Against Open-Vocabulary Object Detection” got accepted in IEEE TDSC! Congrats to Liangbo! 
@@ -45,6 +85,7 @@ What’s New
 [4/2025] Our paper “Poisoning as a Post-Protection: Mitigating Membership Privacy Leakage From Gradient and Prediction of Federated Models” got accepted in [IEEE TDSC](https://gyliu1991.github.io/) !
 
 [3/2025] Our paper “Prototype Surgery: Tailoring Neural Prototypes via Soft Labels for Efficient Machine Unlearning” got accepted in [ACM CCS](https://www.sigsac.org/ccs/CCS2025/) 2025!
+</div>
 
 Research Areas
 ====
