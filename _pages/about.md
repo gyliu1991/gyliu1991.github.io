@@ -100,45 +100,90 @@ Selected Publications
 ====
 *(Full list available on [Publications](/publications/) and [Google Scholar](https://scholar.google.com/citations?user=S-wWZmwAAAAJ). `*` denotes Corresponding Author.)*
 
-* **[ICML 2026]** Fingerprinting Pre-trained Encoders under Arbitrary Downstream Fine-Tuning via Adversarial Shifting  
-  Tianlong Xu, Zixiong Wang, Lishuai Hou, **Gaoyang Liu\***, Chen Wang, Xiaoyi Fan  
-  *International Conference on Machine Learning (ICML)*, 2026. **`[CCF-A]`**
+<div class="pub-item">
+  <span class="badge badge-venue">ICML 2026</span>
+  <span class="badge badge-ccf">CCF-A</span>
+  <span class="pub-title">Fingerprinting Pre-trained Encoders under Arbitrary Downstream Fine-Tuning via Adversarial Shifting</span>
+  <div class="pub-authors">Tianlong Xu, Zixiong Wang, Lishuai Hou, <b>Gaoyang Liu*</b>, Chen Wang, Xiaoyi Fan</div>
+  <div class="pub-venue"><i>International Conference on Machine Learning (ICML)</i>, 2026.</div>
+</div>
 
-* **[IEEE TDSC 2026]** Manipulating Multimodal Neurons: A Semantically Guided Adversarial Attack Against Open-Vocabulary Object Detection  
-  Liangbo Hou, Zishan Nie, **Gaoyang Liu**, Yuhao Zhang, Zhenkai Yang, Xinyi Yang, Kai Peng  
-  *IEEE Transactions on Dependable and Secure Computing (TDSC)*, 2026. **`[CCF-A / CAS Q1 TOP]`**
+<div class="pub-item">
+  <span class="badge badge-venue">IEEE TDSC 2026</span>
+  <span class="badge badge-ccf">CCF-A</span>
+  <span class="badge badge-top">CAS Q1 TOP</span>
+  <span class="pub-title">Manipulating Multimodal Neurons: A Semantically Guided Adversarial Attack Against Open-Vocabulary Object Detection</span>
+  <div class="pub-authors">Liangbo Hou, Zishan Nie, <b>Gaoyang Liu</b>, Yuhao Zhang, Zhenkai Yang, Xinyi Yang, Kai Peng</div>
+  <div class="pub-venue"><i>IEEE Transactions on Dependable and Secure Computing (TDSC)</i>, 2026.</div>
+</div>
 
-* **[IEEE TDSC 2026]** Black-Box Membership Inference Attacks against Contrastive Learning via Aggressive Data Augmentations  
-  Zixiong Wang, Lishuai Hou, **Gaoyang Liu\***, Jianfeng Lu, Desheng Wang, Ahmed M. Abdelmoniem, Chen Wang  
-  *IEEE Transactions on Dependable and Secure Computing (TDSC)*, 2026. **`[CCF-A / CAS Q1 TOP]`**
+<div class="pub-item">
+  <span class="badge badge-venue">IEEE TDSC 2026</span>
+  <span class="badge badge-ccf">CCF-A</span>
+  <span class="badge badge-top">CAS Q1 TOP</span>
+  <span class="pub-title">Black-Box Membership Inference Attacks against Contrastive Learning via Aggressive Data Augmentations</span>
+  <div class="pub-authors">Zixiong Wang, Lishuai Hou, <b>Gaoyang Liu*</b>, Jianfeng Lu, Desheng Wang, Ahmed M. Abdelmoniem, Chen Wang</div>
+  <div class="pub-venue"><i>IEEE Transactions on Dependable and Secure Computing (TDSC)</i>, 2026.</div>
+</div>
 
-* **[ACM CCS 2025]** Prototype Surgery: Tailoring Neural Prototypes via Soft Labels for Efficient Machine Unlearning  
-  **Gaoyang Liu**, Xijie Wang, Zixiong Wang, Chen Wang, Ahmed M. Abdelmoniem, Desheng Wang  
-  *ACM Conference on Computer and Communications Security (CCS)*, 2025. **`[CCF-A]`**
+<div class="pub-item">
+  <span class="badge badge-venue">ACM CCS 2025</span>
+  <span class="badge badge-ccf">CCF-A</span>
+  <span class="pub-title">Prototype Surgery: Tailoring Neural Prototypes via Soft Labels for Efficient Machine Unlearning</span>
+  <div class="pub-authors"><b>Gaoyang Liu</b>, Xijie Wang, Zixiong Wang, Chen Wang, Ahmed M. Abdelmoniem, Desheng Wang</div>
+  <div class="pub-venue"><i>ACM Conference on Computer and Communications Security (CCS)</i>, 2025.</div>
+</div>
 
-* **[ACM KDD 2025]** Breaking the Boundary Barrier: Robust Model Fingerprinting via Unlearnable Examples in Model-Parameter Space  
-  Tianlong Xu, Zixiong Wang, **Gaoyang Liu\***, Jian Chen, Ahmed M. Abdelmoniem, Chen Wang  
-  *ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)*, 2025. **`[CCF-A]`**
+<div class="pub-item">
+  <span class="badge badge-venue">ACM KDD 2025</span>
+  <span class="badge badge-ccf">CCF-A</span>
+  <span class="pub-title">Breaking the Boundary Barrier: Robust Model Fingerprinting via Unlearnable Examples in Model-Parameter Space</span>
+  <div class="pub-authors">Tianlong Xu, Zixiong Wang, <b>Gaoyang Liu*</b>, Jian Chen, Ahmed M. Abdelmoniem, Chen Wang</div>
+  <div class="pub-venue"><i>ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)</i>, 2025.</div>
+</div>
 
-* **[ACM KDD 2025]** From Expansion to Retraction: Long-tailed Machine Unlearning via Boundary Manipulation  
-  Min Chen, Weizhuo Gao, **Gaoyang Liu\***, Chen Wang, Ahmed M. Abdelmoniem, Kai Peng  
-  *ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)*, 2025. **`[CCF-A]`**
+<div class="pub-item">
+  <span class="badge badge-venue">ACM KDD 2025</span>
+  <span class="badge badge-ccf">CCF-A</span>
+  <span class="pub-title">From Expansion to Retraction: Long-tailed Machine Unlearning via Boundary Manipulation</span>
+  <div class="pub-authors">Min Chen, Weizhuo Gao, <b>Gaoyang Liu*</b>, Chen Wang, Ahmed M. Abdelmoniem, Kai Peng</div>
+  <div class="pub-venue"><i>ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)</i>, 2025.</div>
+</div>
 
-* **[IEEE TDSC 2025]** Poisoning as a Post-Protection: Mitigating Membership Privacy Leakage From Gradient and Prediction of Federated Models  
-  **Gaoyang Liu\***, Tianlong Xu, Yang Yang, Ahmed M. Abdelmoniem, Chen Wang, Jiangchuan Liu  
-  *IEEE Transactions on Dependable and Secure Computing (TDSC)*, 2025. **`[CCF-A / CAS Q1 TOP]`**
+<div class="pub-item">
+  <span class="badge badge-venue">IEEE TDSC 2025</span>
+  <span class="badge badge-ccf">CCF-A</span>
+  <span class="badge badge-top">CAS Q1 TOP</span>
+  <span class="pub-title">Poisoning as a Post-Protection: Mitigating Membership Privacy Leakage From Gradient and Prediction of Federated Models</span>
+  <div class="pub-authors"><b>Gaoyang Liu*</b>, Tianlong Xu, Yang Yang, Ahmed M. Abdelmoniem, Chen Wang, Jiangchuan Liu</div>
+  <div class="pub-venue"><i>IEEE Transactions on Dependable and Secure Computing (TDSC)</i>, 2025.</div>
+</div>
 
-* **[NeurIPS 2024]** United We Stand, Divided We Fall: Fingerprinting Deep Neural Networks via Adversarial Trajectories  
-  Tianlong Xu, Chen Wang, **Gaoyang Liu\***, Yang Yang, Kai Peng, Wei Liu  
-  *Advances in Neural Information Processing Systems (NeurIPS)*, 2024. **`[CCF-A]`**
+<div class="pub-item">
+  <span class="badge badge-venue">NeurIPS 2024</span>
+  <span class="badge badge-ccf">CCF-A</span>
+  <span class="pub-title">United We Stand, Divided We Fall: Fingerprinting Deep Neural Networks via Adversarial Trajectories</span>
+  <div class="pub-authors">Tianlong Xu, Chen Wang, <b>Gaoyang Liu*</b>, Yang Yang, Kai Peng, Wei Liu</div>
+  <div class="pub-venue"><i>Advances in Neural Information Processing Systems (NeurIPS)</i>, 2024.</div>
+</div>
 
-* **[Nature Machine Intelligence 2024]** Shielding Sensitive Medical Imaging Data  
-  **Gaoyang Liu**, Chen Wang, Tian Xia  
-  *Nature Machine Intelligence (News & Views)*, 2024. **`[Nature Portfolio]`**
+<div class="pub-item">
+  <span class="badge badge-venue">Nature MI 2024</span>
+  <span class="badge badge-top">Nature Portfolio</span>
+  <span class="pub-title">Shielding Sensitive Medical Imaging Data</span>
+  <div class="pub-authors"><b>Gaoyang Liu</b>, Chen Wang, Tian Xia</div>
+  <div class="pub-venue"><i>Nature Machine Intelligence (News &amp; Views)</i>, 2024.</div>
+</div>
 
-* **[IEEE/ACM IWQoS 2021]** FedEraser: Enabling Efficient Client-Level Data Removal From Federated Learning Models  
-  **Gaoyang Liu**, Xiaoqiang Ma, Yang Yang, Chen Wang, Jiangchuan Liu  
-  *IEEE/ACM International Symposium on Quality of Service (IWQoS)*, 2021. **`[500+ Citations / Pioneering Work in Federated Unlearning]`**
+<div class="pub-item">
+  <span class="badge badge-venue">IWQoS 2021</span>
+  <span class="badge badge-top">500+ Citations</span>
+  <span class="badge badge-top">Pioneering Work in Federated Unlearning</span>
+  <span class="pub-title">FedEraser: Enabling Efficient Client-Level Data Removal From Federated Learning Models</span>
+  <div class="pub-authors"><b>Gaoyang Liu</b>, Xiaoqiang Ma, Yang Yang, Chen Wang, Jiangchuan Liu</div>
+  <div class="pub-venue"><i>IEEE/ACM International Symposium on Quality of Service (IWQoS)</i>, 2021.</div>
+</div>
+
 
 
 Research Grants
