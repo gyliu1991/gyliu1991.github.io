@@ -61,6 +61,31 @@ Research Grants
 * National Natural Science Foundation of China (Youth Program), No.62506138, 1/2026-12/2028, PI
 * Department of Science and Technology of Hubei Province (Regional Science and Technology Innovation Program - International S&T Cooperation), No. 2025EHA033, 8/2025-7/2027, PI
 
+Honors & Student Supervision
+====
+* **World's Top 2% Scientists**, Stanford University / Elsevier, 2026.
+* **MOE Overseas Postdoctoral Talent Introduction Program** (教育部海外博士后引才专项计划项目入选者（回国工作层次）).
+* **National Grand Prize (Advisor)**, AI Special Track, 19th "Challenge Cup" National Competition (第十九届“挑战杯”揭榜挂帅擂台赛人工智能领域主擂台赛特等奖), 2025.
+* **National Finalist (Advisor)**, 1st National College Student Artificial Intelligence Security Competition, 2025.
+
+Academic Services
+====
+* **Technical Committee:** Member, Technical Committee on Artificial Intelligence and Security, Chinese Association for Artificial Intelligence (CAAI), 2025 – Present.
+* **Session Chair:**
+  * 2026 IEEE 26th International Conference on Communication Technology (IEEE ICCT 2026), Zhuhai, China, Oct. 2026.
+  * 2026 IEEE/CIC International Conference on Communications in China (ICCC 2026), Wuhan, China, 2026.
+* **Program Committee (PC) Member:** AAAI 2026, IWCMC 2026.
+* **Regular Reviewer:**
+  * *Conferences:* NeurIPS, ICML, CVPR, *ACL / ARR.
+  * *Journals:* IEEE Transactions on Dependable and Secure Computing (TDSC), IEEE Transactions on Mobile Computing (TMC).
+* **Professional Memberships:** Member of IEEE, ACM, CAAI, and CCF.
+
+Invited Talks
+====
+* **Invited Speaker**, *2026 IEEE 26th International Conference on Communication Technology (IEEE ICCT 2026)*, Zhuhai, China, Oct. 2026.
+* **Invited Speaker**, *2024 10th International Conference on Computing and Data Engineering (ICCDE 2024)*, Bangkok, Thailand, Jan. 2024.
+
+
 Prospective Students
 ====
 Our lab has several open research positions for prospective graduate students (Ph.D./Master programs) and undergraduate research interns. We are looking for self-motivated students to work together on various exciting projects. If you are interested, please drop me an email with your CV via email:  
