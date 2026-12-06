@@ -287,22 +287,22 @@ Selected Publications
 Research Grants
 ===
 <div class="info-item">
-  <span class="badge badge-soft">2027 – 2029</span>
   <span class="badge badge-venue">Task Co-Investigator</span>
+  <span class="badge badge-soft">2027 – 2029</span>
   <span class="info-title">National Natural Science Foundation of China (NSFC) – NSAF Joint Program</span>
   <div class="info-sub">Grant No. U2630218</div>
 </div>
 
 <div class="info-item">
+  <span class="badge badge-venue">PI</span>  
   <span class="badge badge-soft">2026 – 2028</span>
-  <span class="badge badge-venue">PI</span>
   <span class="info-title">National Natural Science Foundation of China (NSFC) – Youth Program</span>
   <div class="info-sub">Grant No. 62506138</div>
 </div>
 
 <div class="info-item">
-  <span class="badge badge-soft">2025 – 2027</span>
   <span class="badge badge-venue">PI</span>
+  <span class="badge badge-soft">2025 – 2027</span>
   <span class="info-title">Key R&amp;D Program of Hubei Province (International Science &amp; Technology Cooperation)</span>
   <div class="info-sub">Grant No. 2025EHA033</div>
 </div>
@@ -372,22 +372,22 @@ Academic Services
 Invited Talks
 ===
 <div class="info-item">
-  <span class="badge badge-soft">Oct. 2026</span>
   <span class="badge badge-venue">Invited Speaker</span>
+  <span class="badge badge-soft">Oct. 2026</span>
   <span class="info-title">2026 IEEE 26th International Conference on Communication Technology (IEEE ICCT 2026)</span>
   <div class="info-sub">Zhuhai, China</div>
 </div>
 
 <div class="info-item">
-  <span class="badge badge-soft">Jun. 2025</span>
   <span class="badge badge-venue">Invited Talk</span>
+  <span class="badge badge-soft">Jun. 2025</span>
   <span class="info-title">Research on Efficient Unlearning Mechanisms for Training Data in AI Models (人工智能模型中训练数据高效遗忘机制的研究)</span>
   <div class="info-sub">School of Artificial Intelligence, Hubei University, Wuhan, China</div>
 </div>
 
 <div class="info-item">
-  <span class="badge badge-soft">Jan. 2024</span>
   <span class="badge badge-venue">Invited Speaker</span>
+  <span class="badge badge-soft">Jan. 2024</span>
   <span class="info-title">2024 10th International Conference on Computing and Data Engineering (ICCDE 2024)</span>
   <div class="info-sub">Bangkok, Thailand</div>
 </div>
