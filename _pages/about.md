@@ -48,11 +48,13 @@ What’s New
 
 Research Areas
 ====
-* Trustworthy Artificial Intelligence (Safety, Privacy, and Security)
-* Security of Large Language Models
-* Data Privacy and Security
-* Machine Unlearning
-* Membership Inference Attacks
+My research aims to build **trustworthy, privacy-preserving, and resilient AI systems**, with a current focus on three interconnected pillars:
+
+* **Machine Unlearning & Privacy for Foundation Models:** Developing practical, scalable, and utility-preserving unlearning mechanisms for LLMs, VLMs, and federated systems, including token-level selective unlearning and cross-scale transferable unlearning.
+* **Trustworthy & Secure AI Agents:** Investigating privacy leakage and security vulnerabilities in modern AI pipelines, including inference-time context membership inference, AI agent memory privacy/poisoning, and adversarial robustness in multimodal models.
+* **Model IP Protection & Content Authenticity:** Designing embedding-free and black-box model fingerprinting for intellectual property protection, as well as cross-level synthetic audio (deepfake) detection for LLM-driven generative models.
+
+---
 
 Research Grants
 ====
