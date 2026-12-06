@@ -7,8 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I am an Assistant Professor at the School of Electronic Information and Communications, Huazhong University of Science and Technology (教育部海外博士后引才专项计划项目入选者(回国工作层次)). I am also listed among the World's Top 2% Scientists (Stanford/Elsevier, 2026) and serve on the Technical Committee on Artificial Intelligence and Security of CAAI. 
-At present, I maintain long-term academic cooperation and joint research work with [Prof. Chen Wang](https://www.chenwang.net.cn/). Before my current position, I was a Post-Doctoral Researcher with the School of Computing Science, Simon Fraser University, BC, Canada, advised by Prof. Jiangchuan Liu (Fellow of The Canadian Academy of Engineering, IEEE Fellow). I obtained my Ph.D. from the School of Electronic Information and Communications, Huazhong University of Science and Technology, Wuhan, China in 2021, advised by Prof. Hongbo Jiang (Member of Academia Europaea, IET Fellow) and Prof. Chen Wang. I received my B.E. from the School of Electronic Information and Communications, Huazhong University of Science and Technology in 2015.
+I am an Assistant Professor at the School of Electronic Information and Communications, Huazhong University of Science and Technology (HUST), and a recipient of the MOE Overseas Postdoctoral Talent Introduction Program (教育部海外博士后引才专项计划项目入选者（回国工作层次）). Prior to joining HUST, I was a Postdoctoral Researcher at Simon Fraser University (SFU), Canada, working with Prof. Jiangchuan Liu (IEEE Fellow, Fellow of The Canadian Academy of Engineering). I received my Ph.D. (2021) and B.E. (2015) from HUST, advised by Prof. Hongbo Jiang (Member of Academia Europaea, IET Fellow) and Prof. Chen Wang.
+
+My research focuses on Trustworthy AI, LLM/Agent Security, and Machine Unlearning. I have published extensively in top-tier venues including ACM CCS, ICML, ACM KDD, CVPR, ACL Findings, IEEE TIFS, and IEEE TDSC, with over 2,300 citations on Google Scholar. I am recognized among the World's Top 2% Scientists (Stanford/Elsevier, 2026), and am a member of IEEE, ACM, CAAI, and CCF. I also serve on the CAAI Technical Committee on AI and Security, and act as a Guest Editor and regular reviewer for leading venues such as USENIX Security, CVPR, ICML, ICLR, AAAI, NeurIPS, ICML, CVPR, IEEE TDSC, and IEEE TMC. 
 
 What’s New
 ====
