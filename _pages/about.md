@@ -327,10 +327,6 @@ Honors & Student Supervision
   <div class="info-sub">第十九届“挑战杯”揭榜挂帅擂台赛人工智能领域主擂台赛特等奖</div>
 </div>
 
-<div class="info-item">
-  <span class="badge badge-venue">2025 · Advisor</span>
-  <span class="info-title">National Finalist, 1st National College Student Artificial Intelligence Security Competition</span>
-</div>
 
 
 
